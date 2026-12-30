@@ -1,6 +1,9 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "FREE REP GUN",
+  "packageName": "com.web2apk.freerepgunxbb5",
+  "orientation": "landscape",
+  "permissions": [
+    "file_manager",
+    "wifi_state"
+  ]
 }
